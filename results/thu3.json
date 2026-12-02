@@ -1,0 +1,81 @@
+{
+  "name": "thu3",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Chỉ bật lật ngang để kiểm tra augmentation hình học đơn giản có giúp mô hình trên ảnh thật không.",
+    "real": 1,
+    "synth": {
+      "count": 0
+    },
+    "augment": {
+      "fliplr": 0.5
+    },
+    "offline": {},
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 0,
+    "augmented": 0
+  },
+  "device": "0",
+  "train_seconds": 109,
+  "labels": "8592691daaab",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 31,
+        "tp": 12,
+        "fp": 4,
+        "ap50": 46.9,
+        "recall": 38.7,
+        "precision": 75.0
+      },
+      "car": {
+        "support": 95,
+        "tp": 60,
+        "fp": 18,
+        "ap50": 67.0,
+        "recall": 63.2,
+        "precision": 76.9
+      },
+      "all": {
+        "support": 126,
+        "tp": 72,
+        "fp": 22,
+        "ap50": 57.0,
+        "recall": 57.1,
+        "precision": 76.6
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 7,
+        "fp": 1,
+        "ap50": 66.4,
+        "recall": 26.9,
+        "precision": 87.5
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 3,
+        "ap50": 99.5,
+        "recall": 100.0,
+        "precision": 88.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 29,
+        "fp": 4,
+        "ap50": 83.0,
+        "recall": 60.4,
+        "precision": 87.9
+      }
+    }
+  }
+}
