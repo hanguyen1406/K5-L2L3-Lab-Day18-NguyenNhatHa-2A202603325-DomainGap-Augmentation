@@ -1,0 +1,14 @@
+{
+  "note": "Chỉ bật mosaic để kiểm tra augmentation ghép ảnh nâng cao có giúp mô hình trên ảnh thật không.",
+  "real": 1,
+  "synth": {
+    "count": 0
+  },
+  "augment": {
+    "mosaic": 0.5
+  },
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}
